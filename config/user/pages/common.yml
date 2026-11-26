@@ -68,6 +68,14 @@ categories:
         url: https://www.didahd.pro/
         icon: fas fa-film
         description: "该网站可提供高分电影资源，支持超清秒播。"
+      - name: "皮皮驴 - 影视资源站"
+        url: https://www.pipilv.cc/
+        icon: fas fa-film
+        description: "皮皮驴（pipilv）影视资源站"
+      - name: "jumomo - 影视资源站"
+        url: https://www.jumomo.fun/
+        icon: fas fa-film
+        description: "jumomo 影视资源站"
   - name: 飞书·种子
     icon: fas fa-download
     sites:
@@ -142,6 +150,13 @@ categories:
         url: https://heroui.pro/
         icon: fas fa-palette
         description: "提供优质UI组件与模板"
+  - name: 飞书·网址收藏
+    icon: fas fa-globe
+    sites:
+      - name: "flgens.com"
+        url: https://www.flgens.com/
+        icon: fas fa-globe
+        description: "flgens.com（站点 403，保留域名备用）"
   - name: 学习资源
     icon: fas fa-graduation-cap
     sites:
